@@ -1,0 +1,6 @@
+easyocr
+opencv-python
+groq
+python-dotenv
+numpy
+Pillow
